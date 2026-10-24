@@ -1,2 +1,2 @@
 Welcome To The Boss-To-Go-Wiki!
-So I Am Theo I Am Your Guide
+So I Am Theo I Am Your Guide So No.1 You Find A Boss Some Are Very Hard Like The Sky Air Boss No.2 The Boss Do Not Attack Until You Hit The Boss No.3 The Boss Do Drop Loot 
